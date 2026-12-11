@@ -21,7 +21,7 @@
     [1;36mownership[0m: [1;33m"End-to-end execution — from Figma concepts to AWS production"[0m,
     [1;36mapproach[0m: [1;33m"Pragmatic, resource-smart engineering with zero-bloat UI"[0m,
     [1;36mcurrently_building[0m: [1;32m"Jeevayur completion"[0m,
-    [1;36mexploring[0m: [1;35m"Agentic AI Workflows,RAG,LangChain,LanGraph, System Design & Production Observability"[0m,
+    [1;36mexploring[0m: [1;35m" Agentic AI Workflows, RAG,LangChain, LanGraph, System Design & Production Observability"[0m,
     [1;36mdaily_habit[0m: [1;32m"DSA & Algorithmic Problem Solving on LeetCode"[0m
   }
 };
