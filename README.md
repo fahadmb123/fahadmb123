@@ -14,7 +14,7 @@
     [1;36mbackend[0m: [1;33m"Node.js, Express.js, REST APIs, Clean Architecture & DDD"[0m,
     [1;36mrealtime[0m: [1;33m"Socket.IO, WebSockets (ws), WebRTC"[0m,
     [1;36mdatabases[0m: [1;33m"PostgreSQL, Prisma ORM, MongoDB, Redis (Caching & Pub/Sub)"[0m,
-    [1;36minfra_and_tools[0m: [1;32m"AWS (EC2, S3), Nginx, Docker, Git, Linux CLI, Figma"[0m
+    [1;36minfra_and_tools[0m: [1;32m"AWS (EC2, S3), Nginx, Git, Linux CLI, Figma"[0m
   },
 
  [1;33mhow_i_build[0m: {
